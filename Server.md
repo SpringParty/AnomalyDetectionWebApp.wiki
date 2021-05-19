@@ -3,13 +3,13 @@ The current server is based on integration between node.js + express.js (server-
 The server listens to the same port as the client, and handles http requests when submitted from client.
 
 # REST Api
-# Get('/')
+## Get('/')
 this request redirecting the user to the main page of the application.
 
-# Get('*')
+## Get('*')
 this request redirecting the user to a 404 page (Page not found).
 
-# Post('/api/detect')
+## Post('/api/detect')
 this request handling detect request, and contains the following steps:
 1. Validating given model type and both csv files (model file and anomaly file) - if one of the parameters is invalid, status 422 is returned.
 2. Uploading both csv files to the server.
