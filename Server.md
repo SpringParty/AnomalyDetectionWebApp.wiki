@@ -1,4 +1,3 @@
-## Server
 The current server is based on integration between node.js + express.js (server-side) and axios.js (client-side).
 The server listens to the same port as the client, and handles http requests when submitted from client.
 
