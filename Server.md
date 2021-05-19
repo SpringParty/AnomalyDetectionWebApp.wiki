@@ -2,7 +2,7 @@ The current server is based on integration between node.js + express.js (server-
 
 The server listens to the same port as the client, and handles http requests when submitted from client.
 
-## REST Api
+# REST Api
 # Get('/')
 this request redirecting the user to the main page of the application.
 
